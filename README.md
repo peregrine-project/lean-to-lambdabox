@@ -4,7 +4,7 @@ The Lean 4 frontend of [Peregrine](https://github.com/peregrine-project/peregrin
 Lean's kernel terms (`Expr`) to the untyped λ□ (LambdaBox) and writes them in Peregrine's
 S-expression format.
 
-- Builds with Lean `v4.35.0` ([`lean-toolchain`](lean-toolchain)).
+- Builds with Lean `v4.36.0` ([`lean-toolchain`](lean-toolchain)).
 - Has no dependencies.
 
 ## Installation
